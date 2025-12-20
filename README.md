@@ -1,4 +1,4 @@
-![Banner](https://github.com/vedantkesharia/vedantkesharia/blob/main/README_BANNER.png)
+![Banner](https://github.com/vedantkesharia/vedantkesharia/blob/main/README_BANNER2.png)
 
 # 💫 About Me:
 <h1 align="center"><b>Hi 👋, I'm Vedant Kesharia</b></h1>
