@@ -71,7 +71,33 @@ An end-to-end cloud data pipeline using a medallion architecture, from raw data 
 
 **Cloud & DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-24292F?style=flat-square&logo=amazonwebservices&logoColor=E9BC60) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-24292F?style=flat-square) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-24292F?style=flat-square&logo=googlecloud&logoColor=E9BC60) ![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=E9BC60) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-24292F?style=flat-square) ![Kubernetes](https://img.shields.io/badge/Kubernetes-24292F?style=flat-square&logo=kubernetes&logoColor=E9BC60) ![Terraform](https://img.shields.io/badge/Terraform-24292F?style=flat-square&logo=terraform&logoColor=E9BC60) ![Helm](https://img.shields.io/badge/Helm-24292F?style=flat-square&logo=helm&logoColor=E9BC60) ![Ansible](https://img.shields.io/badge/Ansible-24292F?style=flat-square&logo=ansible&logoColor=E9BC60) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292F?style=flat-square&logo=githubactions&logoColor=E9BC60) ![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=E9BC60)
+![AWS](https://img.shields.io/badge/AWS-24292F?style=flat-square&logo=amazonwebservices&logoColor=E9BC60)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-24292F?style=flat-square)
+![Google Cloud (GCP)](https://img.shields.io/badge/Google_Cloud_%28GCP%29-24292F?style=flat-square&logo=googlecloud&logoColor=E9BC60)
+![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=E9BC60)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-24292F?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-24292F?style=flat-square&logo=kubernetes&logoColor=E9BC60)
+![Terraform](https://img.shields.io/badge/Terraform-24292F?style=flat-square&logo=terraform&logoColor=E9BC60)
+![Helm](https://img.shields.io/badge/Helm-24292F?style=flat-square&logo=helm&logoColor=E9BC60)
+![Ansible](https://img.shields.io/badge/Ansible-24292F?style=flat-square&logo=ansible&logoColor=E9BC60)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292F?style=flat-square&logo=githubactions&logoColor=E9BC60)
+![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=E9BC60)
+
+**AWS Services & Cloud Architecture**
+
+| Domain | AWS Services & Architecture |
+| :--- | :--- |
+| **Compute & Containers** | EC2 · Lambda · EKS · ECR · ECS · Fargate · EC2 Auto Scaling |
+| **Storage** | S3 · EBS · EFS |
+| **Databases & Caching** | DynamoDB · DAX · DocumentDB · RDS · Aurora · ElastiCache |
+| **Networking & API Management** | VPC · API Gateway · ALB · NLB · Route 53 · CloudFront |
+| **Messaging & Orchestration** | SQS · SNS · EventBridge · EventBridge Scheduler · MSK · Step Functions |
+| **Security & Identity** | IAM · KMS · WAF · Secrets Manager |
+| **Monitoring & Management** | CloudWatch · CloudTrail · Systems Manager (SSM) |
+| **CI/CD & Infrastructure** | CodePipeline · CodeBuild · CloudFormation |
+| **AI & Machine Learning** | Amazon Bedrock · SageMaker |
+
+**Cloud System Design:** Horizontal Scaling · Load Balancing · High Availability · Multi-AZ Architecture · Distributed Caching · CDN · Serverless Architecture · Event-Driven Microservices · Fault Tolerance · Observability
 
 **Observability & reliability**
 
@@ -93,7 +119,6 @@ An end-to-end cloud data pipeline using a medallion architecture, from raw data 
 
 ![Postman](https://img.shields.io/badge/Postman-24292F?style=flat-square&logo=postman&logoColor=E9BC60) ![Maven](https://img.shields.io/badge/Maven-24292F?style=flat-square&logo=apachemaven&logoColor=E9BC60) ![npm](https://img.shields.io/badge/npm-24292F?style=flat-square&logo=npm&logoColor=E9BC60) ![pytest](https://img.shields.io/badge/pytest-24292F?style=flat-square&logo=pytest&logoColor=E9BC60) ![Playwright](https://img.shields.io/badge/Playwright-24292F?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-24292F?style=flat-square&logo=vercel&logoColor=E9BC60) ![Netlify](https://img.shields.io/badge/Netlify-24292F?style=flat-square&logo=netlify&logoColor=E9BC60) ![Render](https://img.shields.io/badge/Render-24292F?style=flat-square&logo=render&logoColor=E9BC60) ![Figma](https://img.shields.io/badge/Figma-24292F?style=flat-square&logo=figma&logoColor=E9BC60)
 
-**AWS services:** EC2 · S3 · Lambda · ECR · IAM · SQS · EventBridge · DynamoDB · Bedrock · CloudWatch
 
 ---
 
