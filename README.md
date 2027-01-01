@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vedantkeshariaportfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-24292F?style=for-the-badge&logo=vercel&logoColor=E9BC60"></a>
+  <a href="https://vedantkesharia.com/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-24292F?style=for-the-badge&logo=vercel&logoColor=E9BC60"></a>
   <a href="https://linkedin.com/in/vedant-kesharia-556603235"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-24292F?style=for-the-badge&logo=linkedin&logoColor=E9BC60"></a>
   <a href="https://drive.google.com/file/d/12zuljFf2bngUrKMhlYRfaBKzvFYVVtK0/view"><img alt="Resume" src="https://img.shields.io/badge/RESUME-24292F?style=for-the-badge&logo=googledrive&logoColor=E9BC60"></a>
   <a href="mailto:keshariavedant@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-24292F?style=for-the-badge&logo=gmail&logoColor=E9BC60"></a>
